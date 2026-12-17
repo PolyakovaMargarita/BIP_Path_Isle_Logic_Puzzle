@@ -4,9 +4,9 @@
 
 ## Контакты и адрес
 
-- Разработчик / GitHub username: `snowingSnake`
+- Разработчик / GitHub username: `PolyakovaMargarita`
 - Support email: `margaritka251289@gmail.com`
-- Планируемый адрес: `https://snowingsnake.github.io/islandOfTheDream`
+- Адрес сайта: `https://polyakovamargarita.github.io/BIP_Path_Isle_Logic_Puzzle`
 - Дата политики: `13 December 2026`
 
 ## Файлы
@@ -25,9 +25,9 @@
 2. GitHub → Settings → Pages → Deploy from a branch.
 3. Выберите нужную ветку и папку `/docs` или `/root`.
 4. Проверьте три публичных URL:
-   - `/index.html`
-   - `/privacy.html`
-   - `/support.html`
+   - `https://polyakovamargarita.github.io/BIP_Path_Isle_Logic_Puzzle/`
+   - `https://polyakovamargarita.github.io/BIP_Path_Isle_Logic_Puzzle/privacy.html`
+   - `https://polyakovamargarita.github.io/BIP_Path_Isle_Logic_Puzzle/support.html`
 5. После публикации убедитесь, что адрес совпадает с `LEGAL_BASE_URL` в `src/shared/config/legal.ts`.
 6. Эти же Privacy и Support URL укажите в App Store Connect и Google Play Console.
 
